@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Data Analyst Tools 2027: Excel, SQL, Python &amp; Power BI</title>
+<meta name="description" content="Ride the Data Metro: learn what Excel, SQL, Python and Power BI do, pick your route and find courses and employers.">
+<meta property="og:title" content="Data Analyst Tools 2027: the Data Metro">
+<meta property="og:description" content="Four tool lines. One destination: your data analyst job.">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,600;12..96,800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--bg:#eef4f8;--card:#fff;--ink:#14213d;--soft:#4c5a75;--xl:#1f7a4a;--sql:#d9601a;--py:#306998;--bi:#f2c811}
+@media(prefers-color-scheme:dark){:root{color-scheme:dark;--bg:#0f1a30;--card:#18264a;--ink:#f1f5ff;--soft:#b5c1dc}}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:'Bricolage Grotesque',system-ui,sans-serif;background:var(--bg);color:var(--ink);line-height:1.6}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--sql);outline-offset:3px}
+.wrap{width:min(1100px,92%);margin:auto}
+header{position:sticky;top:0;z-index:5;background:var(--card);border-bottom:6px solid;border-image:linear-gradient(90deg,var(--xl) 25%,var(--sql) 25% 50%,var(--py) 50% 75%,var(--bi) 75%) 1}
+nav{display:flex;justify-content:space-between;align-items:center;padding:14px 0;gap:12px;flex-wrap:wrap}
+.brand{font-weight:800;font-size:1.3rem;text-decoration:none}
+#links{display:flex;gap:22px;align-items:center}
+#links a{text-decoration:none;font-weight:600}
+#menu{display:none}
+.btn{display:inline-block;background:var(--ink);color:var(--bg)!important;border:2px solid var(--ink);padding:11px 22px;border-radius:40px;font-family:inherit;font-weight:600;font-size:1rem;text-decoration:none;cursor:pointer}
+.btn.alt{background:transparent;color:var(--ink)!important}
+.hero{display:grid;grid-template-columns:1.1fr 1fr;gap:30px;align-items:center;padding:64px 0}
+h1{font-size:clamp(2.6rem,7vw,5.2rem);line-height:.98;font-weight:800;letter-spacing:-.02em}
+.hero p{margin:22px 0;color:var(--soft);font-size:1.15rem;max-width:46ch}
+.row{display:flex;gap:12px;flex-wrap:wrap}
+svg{width:100%;height:auto}
+.track{fill:none;stroke-width:14;stroke-linecap:round}
+.train{fill:none;stroke:#fff;stroke-width:5;stroke-linecap:round;stroke-dasharray:1 46;animation:ride 2s linear infinite}
+@keyframes ride{to{stroke-dashoffset:-47}}
+section{padding:52px 0;scroll-margin-top:80px}
+h2{font-size:clamp(1.8rem,4vw,2.8rem);line-height:1.1;margin-bottom:8px}
+.lead{color:var(--soft);margin-bottom:26px}
+.tabs{display:grid;grid-template-columns:repeat(4,1fr);gap:10px}
+.tabs button{--c:var(--xl);font-family:inherit;font-weight:800;font-size:1.15rem;padding:16px;border:3px solid var(--c);border-radius:16px;background:var(--card);color:var(--ink);cursor:pointer}
+.tabs button[aria-selected=true]{background:var(--c);color:#fff}
+.tabs button.gold[aria-selected=true]{color:#14213d}
+.board{--c:var(--xl);background:var(--card);border-radius:24px;padding:28px;margin-top:16px;border-top:10px solid var(--c)}
+.stops{display:flex;list-style:none;margin:22px 0;position:relative}
+.stops::before{content:"";position:absolute;left:12%;right:12%;top:11px;height:6px;background:var(--c)}
+.stops li{flex:1;text-align:center;font-weight:600;position:relative;padding:0 4px;overflow-wrap:anywhere}
+.stops li::before{content:"";display:block;width:28px;height:28px;margin:0 auto 10px;border-radius:50%;background:var(--card);border:6px solid var(--c)}
+pre{background:#14213d;color:#e8f0ff;padding:16px;border-radius:12px;overflow-x:auto;font-size:.9rem}
+.route{background:var(--py);color:#fff;border-radius:28px;padding:34px}
+.route .row{margin:18px 0}
+.route button{font-family:inherit;font-weight:600;font-size:1rem;padding:10px 18px;border-radius:30px;border:2px solid #fff;background:none;color:#fff;cursor:pointer}
+.route button[aria-pressed=true]{background:var(--bi);border-color:var(--bi);color:#14213d}
+#answer{font-size:1.3rem;font-weight:600}
+.tickets{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:22px}
+.ticket{display:flex;flex-direction:column;background:var(--card);border-radius:18px;text-decoration:none;transition:transform .2s}
+.ticket:hover{transform:translateY(-6px) rotate(-1deg)}
+.ticket div{padding:22px;flex:1}
+.ticket h3{line-height:1.25;margin-bottom:8px}
+.ticket p{color:var(--soft)}
+.ticket span{border-top:3px dashed var(--bg);padding:14px 22px;font-weight:800;border-bottom:8px solid var(--c);border-radius:0 0 18px 18px}
+.help{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr));gap:18px}
+.help a{padding:26px;border-radius:50px 12px;color:#fff;background:var(--c);text-decoration:none;font-weight:600}
+.help strong{display:block;font-size:1.4rem;line-height:1.2;margin-bottom:8px}
+.help a.gold{color:#14213d}
+footer{background:#14213d;color:#fff;padding:48px 0 24px;margin-top:40px}
+.cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:26px}
+footer a{display:block;margin-top:8px;color:#cfdbf5}
+footer small{display:block;margin-top:32px;color:#9fb0d4}
+@media(max-width:760px){
+.hero{grid-template-columns:1fr;padding:36px 0}
+.tabs{grid-template-columns:1fr 1fr}
+#menu{display:block}
+#links{display:none;width:100%;flex-direction:column;align-items:flex-start}
+#links.open{display:flex}
+.board,.route{padding:20px}
+.stops{flex-direction:column;gap:14px}
+.stops::before{display:none}
+.stops li{display:flex;align-items:center;gap:12px;text-align:left}
+.stops li::before{margin:0;flex:none}
+}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<header>
+  <nav class="wrap" aria-label="Main">
+    <a class="brand" href="#top">🚇 Data Metro 2027</a>
+    <button id="menu" class="btn alt" aria-expanded="false" aria-controls="links">Menu</button>
+    <div id="links">
+      <a href="#lines">Tool lines</a>
+      <a href="#route">Find my route</a>
+      <a href="#courses">Courses</a>
+      <a class="btn" href="https://www.jobuniverse.in/companies" target="_blank" rel="noopener">See companies</a>
+    </div>
+  </nav>
+</header>
+
+<main id="top" class="wrap">
+  <div class="hero">
+    <div>
+      <h1>Next stop: data analyst.</h1>
+      <p>Data Analyst Tools 2027 on one map. Ride the Excel, SQL, Python and Power BI lines, and get off where the jobs are.</p>
+      <div class="row">
+        <a class="btn" href="#lines">Explore the lines</a>
+        <a class="btn alt" href="https://www.jobuniverse.in/blog/blog-data-analyst-tools-2027-excel-sql-python-power-bi" target="_blank" rel="noopener">Read the full guide</a>
+      </div>
+    </div>
+    <svg viewBox="0 0 420 340" role="img" aria-label="Four tool lines meeting at one station called Hired">
+      <g class="track">
+        <path style="stroke:var(--xl)" d="M20 40H130L270 170"/>
+        <path style="stroke:var(--sql)" d="M20 125H110L155 170H270"/>
+        <path style="stroke:var(--py)" d="M20 215H110L155 170H270"/>
+        <path style="stroke:var(--bi)" d="M20 300H140L270 170"/>
+      </g>
+      <g class="train">
+        <path d="M20 40H130L270 170"/><path d="M20 125H110L155 170H270"/>
+        <path d="M20 215H110L155 170H270"/><path d="M20 300H140L270 170"/>
+      </g>
+      <g fill="currentColor" font-weight="800" font-size="17">
+        <text x="20" y="22">Excel</text><text x="20" y="107">SQL</text><text x="20" y="197">Python</text><text x="20" y="282">Power BI</text>
+      </g>
+      <circle cx="330" cy="170" r="66" fill="var(--card)" stroke="currentColor" stroke-width="10"/>
+      <text x="330" y="178" text-anchor="middle" font-size="24" font-weight="800" fill="currentColor">Hired</text>
+    </svg>
+  </div>
+
+  <section id="lines">
+    <h2>Pick a tool line</h2>
+    <p class="lead">Tap a line to see its stops and a taste of the work.</p>
+    <div class="tabs" role="tablist">
+      <button role="tab" style="--c:var(--xl)">Excel</button>
+      <button role="tab" style="--c:var(--sql)">SQL</button>
+      <button role="tab" style="--c:var(--py)">Python</button>
+      <button role="tab" class="gold" style="--c:var(--bi)">Power BI</button>
+    </div>
+    <div class="board" id="board" role="tabpanel" aria-live="polite">
+      <h3 id="job"></h3>
+      <ol class="stops" id="stops"></ol>
+      <pre><code id="code"></code></pre>
+    </div>
+  </section>
+
+  <section id="route">
+    <div class="route">
+      <h2>Where are you boarding?</h2>
+      <p>Choose the line that sounds like you.</p>
+      <div class="row">
+        <button data-a="Start with Excel, then SQL, Power BI and Python.">I’m a complete beginner</button>
+        <button data-a="Go to SQL next, then Power BI. You already know the spreadsheet side.">I use Excel at work</button>
+        <button data-a="Learn SQL well, then Power BI. Your coding habits will make Python feel familiar.">I can already code</button>
+        <button data-a="Pair Excel and SQL with requirements and process skills for business analyst roles.">I like working with people</button>
+      </div>
+      <p id="answer" aria-live="polite">Your route will appear here.</p>
+    </div>
+  </section>
+
+  <section id="courses">
+    <h2>Grab your ticket</h2>
+    <p class="lead">Courses from JustAcademy, matched to different starting points.</p>
+    <div class="tickets">
+      <a class="ticket" style="--c:var(--xl)" href="https://www.justacademy.co/course-detail/data-analyst-foundation-advanced-excel-sql-power-bi" target="_blank" rel="noopener"><div><h3>Data Analyst Foundation</h3><p>Advanced Excel, SQL and Power BI in live classes, with a capstone project.</p></div><span>View course</span></a>
+      <a class="ticket" style="--c:var(--py)" href="https://www.justacademy.co/job-bootcamp-detail/data-analytics-bootcamp-online-live-training-with-real-world-projects" target="_blank" rel="noopener"><div><h3>Data Analytics Bootcamp</h3><p>Online live training with real-world projects, including Python and Tableau.</p></div><span>View bootcamp</span></a>
+      <a class="ticket" style="--c:var(--bi)" href="https://www.justacademy.co/course-detail/advanced-excel-power-bi" target="_blank" rel="noopener"><div><h3>Advanced Excel and Power BI</h3><p>PivotTables, Power Query, data modelling and dashboards.</p></div><span>View course</span></a>
+      <a class="ticket" style="--c:var(--sql)" href="https://www.justacademy.co/course-detail/mumbai/power-bi-and-sql-training-in-mumbai" target="_blank" rel="noopener"><div><h3>Power BI and SQL, Mumbai</h3><p>Classroom training in Borivali East.</p></div><span>View course</span></a>
+      <a class="ticket" style="--c:var(--xl)" href="https://www.justacademy.co/course-detail/mumbai/business-analyst-course-in-mumbai" target="_blank" rel="noopener"><div><h3>Business Analyst, Mumbai</h3><p>Requirements, process modelling, Agile and SQL reporting.</p></div><span>View course</span></a>
+    </div>
+  </section>
+
+  <section>
+    <h2>Before you get off the train</h2>
+    <p class="lead">Skills get you close. These help you land safely.</p>
+    <div class="help">
+      <a style="--c:var(--sql)" href="https://www.jobuniverse.in/blog/how-to-find-verified-jobs-in-india-2027" target="_blank" rel="noopener"><strong>Find verified jobs</strong>Spot job scams before you apply.</a>
+      <a style="--c:var(--xl)" href="https://www.jobuniverse.in/companies" target="_blank" rel="noopener"><strong>Explore companies</strong>See which employers are listing openings.</a>
+      <a class="gold" style="--c:var(--bi)" href="https://www.jobuniverse.in/blog/blog-data-analyst-tools-2027-excel-sql-python-power-bi" target="_blank" rel="noopener"><strong>Read the 2027 guide</strong>Skills, roadmap, salaries and FAQs.</a>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="cols">
+      <div><h3>🚇 Data Metro 2027</h3><p>Learn one stop at a time.</p></div>
+      <div><h3>Jobs</h3><a href="https://www.jobuniverse.in/companies">Companies</a><a href="https://www.jobuniverse.in/blog/how-to-find-verified-jobs-in-india-2027">Verified jobs guide</a><a href="https://www.jobuniverse.in/blog/blog-data-analyst-tools-2027-excel-sql-python-power-bi">Data analyst tools guide</a></div>
+      <div><h3>Courses</h3><a href="https://www.justacademy.co/course-detail/data-analyst-foundation-advanced-excel-sql-power-bi">Data Analyst Foundation</a><a href="https://www.justacademy.co/job-bootcamp-detail/data-analytics-bootcamp-online-live-training-with-real-world-projects">Analytics Bootcamp</a><a href="https://www.justacademy.co/course-detail/advanced-excel-power-bi">Excel and Power BI</a><a href="https://www.justacademy.co/course-detail/mumbai/power-bi-and-sql-training-in-mumbai">Power BI and SQL, Mumbai</a><a href="https://www.justacademy.co/course-detail/mumbai/business-analyst-course-in-mumbai">Business Analyst, Mumbai</a></div>
+    </div>
+    <small>Product names belong to their respective owners. <a href="#top">Back to top</a></small>
+  </div>
+</footer>
+
+<script>
+const lines=[
+ ['var(--xl)','Excel: look at the data quickly',['XLOOKUP','PivotTables','Power Query','Dashboards'],'=SUMIFS(Orders[Value], Orders[City], "Mumbai")'],
+ ['var(--sql)','SQL: ask the database',['SELECT','GROUP BY','JOINs','Window functions'],'SELECT city, SUM(order_value) AS revenue\nFROM orders\nGROUP BY city;'],
+ ['var(--py)','Python: automate the repeat work',['Basics','pandas','Charts','Statistics'],'import pandas as pd\norders = pd.read_csv("orders.csv")\nprint(orders.groupby("city")["order_value"].sum())'],
+ ['var(--bi)','Power BI: show people what to do',['Power Query','Data model','DAX','Reports'],'Revenue = SUM(Orders[order_value])']
+];
+const $=id=>document.getElementById(id);
+const tabs=[...document.querySelectorAll('[role=tab]')];
+function ride(i){
+  const [c,title,stops,code]=lines[i];
+  tabs.forEach((t,n)=>t.setAttribute('aria-selected',n===i));
+  $('board').style.setProperty('--c',c);
+  $('job').textContent=title;
+  $('stops').innerHTML=stops.map(s=>`<li>${s}</li>`).join('');
+  $('code').textContent=code;
+}
+tabs.forEach((t,i)=>t.onclick=()=>ride(i));
+ride(0);
+const picks=[...document.querySelectorAll('[data-a]')];
+picks.forEach(b=>{b.setAttribute('aria-pressed',false);b.onclick=()=>{
+  picks.forEach(x=>x.setAttribute('aria-pressed',x===b));
+  $('answer').textContent=b.dataset.a;
+}});
+$('menu').onclick=()=>$('menu').setAttribute('aria-expanded',$('links').classList.toggle('open'));
+$('links').onclick=e=>{if(e.target.tagName==='A'){$('links').classList.remove('open');$('menu').setAttribute('aria-expanded',false)}};
+</script>
+</body>
+</html>
